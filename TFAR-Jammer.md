@@ -1,4 +1,4 @@
-The TFAR jammer can be placed on any object or unit. If placed on a position, it will spawn a data-terminal with base-game animation. Any object set as TFAR jammer that is currently active will emit a 3D sound when players come close.
+The TFAR jammer can be placed on any object or unit. If placed on a position, it will spawn a data-terminal with base-game animation. Any object set as TFAR jammer that is currently active will emit a 3D sound when players come close. The jammer stops automatically if the object is deleted or destroyed.  
 
 The Jamming is calculated lineary from the border of the jammer radius towards the center. A base jamming strength of 50 seems to completely disable short-range if you are 30-45% towards the center of the jammer. 
 
