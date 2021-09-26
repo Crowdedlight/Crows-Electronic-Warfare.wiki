@@ -32,4 +32,6 @@ UGV drones can be jammed with a jammer antenna. By default, all UGV vehicles wil
 If you wish to disable the code controlling the Spectrum Device to use your own, then it can be disabled in addon settings or by setting ``crowsEW_spectrum_spectrumEnable = false;``
 
 ## Images
+![20210926143246_1](https://user-images.githubusercontent.com/7889925/134808185-765b827f-780d-435e-a16e-6094ebca9990.jpg)
+![20210926142810_1](https://user-images.githubusercontent.com/7889925/134808142-5e232b85-128b-4363-840c-d1f12eaf3964.jpg)
 
