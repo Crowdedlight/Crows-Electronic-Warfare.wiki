@@ -4,7 +4,9 @@ The spectrum device will not show a signal for your own transmission, but all fr
 
 Can be used for PVP scenarios where you can track or mislead enemies by the use of radio. 
 
-**Listening to TFAR traffic**
+OBS: Zeus radio transmissions will also show up, either from the remote-controlled unit, or from the real zeus-body, if no unit is RC'ed. 
+
+### Listening to TFAR traffic
 If you have the Icom device in your inventory, (found under misc and looks like a radio) then you can listen to the TFAR traffic you are tracking by holding down left-mousebutton. You can with ``ctrl+p`` change settings for the Icom device such as stereo settings and volume, **however do not set the Icom as active radio** as it will disappear from inventory. 
 
 **Only tested with TFAR BETA**.
